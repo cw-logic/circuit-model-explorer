@@ -1,0 +1,32 @@
+# CCS / TI build outputs
+Debug/
+Release/
+*.obj
+*.out
+*.hex
+*.map
+*.d
+*.mk
+*.opt
+*.xml.linkInfo
+*linkInfo.xml
+ccsObjs.opt
+
+# TI CCS IDE metadata & auto-generated tooling caches
+.clangd
+.launches/
+.metadata/
+*.idx
+*.log
+
+# Simulation / editor / OS temporary files
+*.tmp
+*.bak
+*~
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# Large raw media (distributed via GitHub Releases)
+*.mp4
